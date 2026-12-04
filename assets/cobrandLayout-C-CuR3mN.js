@@ -1,0 +1,1 @@
+function e(e,t,n,r,i){let a=n*.36,o=n*.52,s=n*1.15,c=r*n;return{tripo:{x:e-a/2-o-c,y:t-n/2,w:c,h:n},makerworld:{x:e+a/2+o,y:t-s/2,w:i*s,h:s},sign:{cx:e,cy:t,size:a}}}export{e as t};

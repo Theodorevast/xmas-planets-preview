@@ -1,0 +1,1 @@
+var e=(typeof location>`u`?null:new URLSearchParams(location.search))!==null&&!0,t=`2027-01-03T23:59:59Z`,n=`#TripoMakerWorld`,r=`https://campaign.makerworld.com/gbn/`,i=`gbn:campaign:story-seen`;export{i as a,r as i,t as n,n as r,e as t};

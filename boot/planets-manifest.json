@@ -1,0 +1,47 @@
+{
+  "posterSize": [
+    2730,
+    1535
+  ],
+  "cutoutSize": [
+    2605,
+    2272
+  ],
+  "planets": [
+    {
+      "file": "boot/planet-1.webp",
+      "leftPct": 29.94,
+      "topPct": 4.4,
+      "widthPct": 18.27,
+      "heightPct": 20.42
+    },
+    {
+      "file": "boot/planet-2.webp",
+      "leftPct": 67.1,
+      "topPct": 21.3,
+      "widthPct": 18.73,
+      "heightPct": 22.01
+    },
+    {
+      "file": "boot/planet-3.webp",
+      "leftPct": 3.53,
+      "topPct": 35.74,
+      "widthPct": 19.65,
+      "heightPct": 23.06
+    },
+    {
+      "file": "boot/planet-4.webp",
+      "leftPct": 35.93,
+      "topPct": 40.49,
+      "widthPct": 21.8,
+      "heightPct": 25.35
+    },
+    {
+      "file": "boot/planet-5.webp",
+      "leftPct": 64.49,
+      "topPct": 67.61,
+      "widthPct": 24.11,
+      "heightPct": 27.29
+    }
+  ]
+}

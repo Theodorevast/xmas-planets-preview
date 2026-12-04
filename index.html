@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head><script src="/xmas-planets-preview/preview-gh-pages.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The Christmas Universe Glitched: five planets, five odd questions. Browse the weirdest 3D ideas or drop your own. Tripo × MakerWorld, #TripoMakerWorld." />
+    <link rel="icon" href="/xmas-planets-preview/favicon.svg" type="image/svg+xml" />
+    <title>The Christmas Universe Glitched · Tripo × MakerWorld</title>
+    <!-- The campaign's three faces are asked for before the stylesheets are read: Instrument Sans (everything
+         read), Grafita (titles) and Alpha Lyrae (a planet's question). The 22 MB Chinese text face (public/fonts/)
+         is deliberately NOT here: it loads only when Chinese copy asks for it (ui/fonts.css). -->
+    <link rel="preload" as="font" type="font/ttf" crossorigin href="/xmas-planets-preview/assets/InstrumentSans-Variable-BjF37L9x.ttf" />
+    <link rel="preload" as="font" type="font/otf" crossorigin href="/xmas-planets-preview/assets/Grafita-Normal-ZIIn24eQ.otf" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/xmas-planets-preview/assets/AlphaLyrae-Medium-CpCrUjFa.woff2" />
+    <script type="module" crossorigin src="/xmas-planets-preview/assets/index-DZELoL8_.js"></script>
+    <link rel="stylesheet" crossorigin href="/xmas-planets-preview/assets/index-CzlwMyHi.css">
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <div id="app"></div>
+    <!-- Keep loading progress and retry accessible before any player JavaScript arrives. -->
+    <div id="boot" data-state="loading">
+      <div class="boot-plate" aria-hidden="true"><img class="boot-poster" src="/xmas-planets-preview/boot/poster-bg.webp" alt="" width="2730" height="1535" decoding="async" fetchpriority="high" draggable="false" /></div>
+      <i class="boot-veil" aria-hidden="true"></i>
+      <i class="boot-clouds" aria-hidden="true"></i>
+      <div class="boot-ui">
+        <i class="boot-frame" aria-hidden="true"></i>
+        <div class="boot-brand">
+          <div class="boot-cobrand" role="img" aria-label="Tripo × MakerWorld"><img class="boot-cb-lockup" src="/xmas-planets-preview/boot/cobrand-lockup.png" alt="" width="641" height="87" draggable="false" /></div>
+          <p class="boot-tag">#TripoMakerWorld</p>
+        </div>
+        <div class="boot-center">
+          <div class="boot-art"></div>
+          <p class="boot-wordmark" lang="en" translate="no"><span class="boot-wm-x">Xmas</span> <span class="boot-wm-u">Universe</span></p>
+          <p class="boot-title">Loading resources…</p>
+        </div>
+        <div class="boot-progress">
+          <strong class="boot-resource">Loading resources…</strong>
+          <span class="boot-pct" aria-hidden="true"><b>0</b></span>
+          <ol class="boot-steps">
+            <li><span>Lighting the 5 planets</span></li>
+            <li><span>Warming Santa's sleigh</span></li>
+            <li><span>Landing in fresh snow</span></li>
+          </ol>
+          <i class="boot-bar" aria-hidden="true"><i class="boot-fill"></i></i>
+          <span class="boot-now" role="status">Loading resources…</span>
+        </div>
+      </div>
+      <a class="boot-reconnect" href="">Reload</a>
+    </div>
+  </body>
+</html>

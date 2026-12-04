@@ -1,0 +1,1 @@
+import{m as e}from"./index-DZELoL8_.js";var t=()=>e(),n=t();export{n,t};

@@ -1,0 +1,1 @@
+var e=`/xmas-planets-preview/assets/InstrumentSans-Variable-BjF37L9x.ttf`;export{e as t};
